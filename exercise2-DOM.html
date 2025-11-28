@@ -1,0 +1,53 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Dynamic Profile Card</title>
+
+        <style>
+    .active-status {
+        background-color: lightgreen;
+        border: 2px solid rgb(40, 74, 40);
+        border-radius: 10px;
+
+    
+    }
+</style>
+
+    </head>
+    <body>
+
+        <div id = "profileCard">
+             <img id="profileImage" src="picturegallery/IMG_4274.jpeg" alt="Profile Image">
+            <h2 id = "profileName">Nokulunga Mazibuko</h2>
+            <p id = "profileRole">Salesforce administrator</p>
+            <p id = "profileBio">Passionate about Salesforce</p>
+            <button id = "updateNameBtn">Update Name</button>
+            <button id = "updateRoleBtn">Update Role</button>
+            <button id = "toggleActiveBtn">Toggle Active Status</button>
+            <button id="changeImageBtn">Change Image</button>
+
+        </div>
+
+        <style>
+            #profileImage {
+                width: 100px;
+                height: auto;
+                border-radius: 70%;
+                margin-right: auto;
+                text-align: center;
+                border-left-width: 0cap;
+                padding: 12px;
+
+
+        
+        
+
+            }
+        </style>
+
+        <script src = "./exercise2-DOM.js"></script>
+    </body>
+    </html>
